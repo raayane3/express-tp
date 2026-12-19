@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "price": 999,
+    "description": "A powerful laptop for professionals"
+  },
+  {
+    "id": 2,
+    "name": "Wireless Mouse",
+    "price": 25,
+    "description": "Ergonomic wireless mouse"
+  },
+  {
+    "id": 4,
+    "name": "USB-C Hub",
+    "price": 39.9,
+    "description": ""
+  },
+  {
+    "id": 5,
+    "name": "USB-C Hub",
+    "price": 39.9,
+    "description": ""
+  }
+]
